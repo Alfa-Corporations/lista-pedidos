@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Lista Minimal</title>
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- html2canvas -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+</head>
+
+<body>
+
+  <main class="app">
+    <section class="card" id="captureArea">
+      <h1>Lista de productos</h1>
+
+      <div class="input-group">
+        <input id="productInput" placeholder="Agregar producto..." />
+        <button id="addBtn">Agregar</button>
+      </div>
+
+      <ul id="productList"></ul>
+    </section>
+
+    <section class="actions">
+      <button id="exportBtn">Exportar imagen</button>
+      <button id="whatsappBtn">Enviar por WhatsApp</button>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
