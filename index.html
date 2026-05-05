@@ -14,22 +14,44 @@
 <body>
 
   <main class="app">
-    <section class="card" id="captureArea">
-      <h1>Lista de productos</h1>
 
-      <div class="input-group">
-        <input id="productInput" placeholder="Agregar producto..." />
-        <button id="addBtn">Agregar</button>
-      </div>
+  <!-- 🔹 NAV -->
+  <div class="tabs">
+    <button class="tab active" data-view="buy">🛒 Comprar</button>
+    <button class="tab" data-view="warehouse">🏪 Bodega</button>
+  </div>
 
-      <ul id="productList"></ul>
-    </section>
+  <!-- 🔹 VISTA COMPRAR -->
+  <section class="card view active" id="view-buy">
+    <h1>🛒 Comprar</h1>
 
-    <section class="actions">
-      <button id="exportBtn">Exportar imagen</button>
-      <button id="whatsappBtn">Enviar por WhatsApp</button>
-    </section>
-  </main>
+    <div class="input-group">
+      <input id="inputBuy" placeholder="Agregar producto..." />
+      <button id="addBuyBtn">Agregar</button>
+    </div>
+
+    <ul id="listBuy"></ul>
+  </section>
+
+  <!-- 🔹 VISTA BODEGA -->
+  <section class="card view" id="view-warehouse">
+    <h1>🏪 Bodega</h1>
+
+    <div class="input-group">
+      <input id="inputWarehouse" placeholder="Agregar producto..." />
+      <button id="addWarehouseBtn">Agregar</button>
+    </div>
+
+    <ul id="listWarehouse"></ul>
+  </section>
+
+  <!-- 🔹 ACCIONES -->
+  <section class="actions">
+    <button id="exportBtn">Exportar imagen</button>
+    <button id="whatsappBtn">Enviar por WhatsApp</button>
+  </section>
+
+</main>
 
   <script src="app.js"></script>
 </body>

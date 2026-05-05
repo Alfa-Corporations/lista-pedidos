@@ -78,3 +78,31 @@ li {
 .actions button {
   flex: 1;
 }
+
+.tabs {
+  display: flex;
+  background: #e5e5ea;
+  border-radius: 12px;
+  padding: 5px;
+  margin-bottom: 15px;
+}
+
+.tab {
+  flex: 1;
+  background: transparent;
+  color: #1c1c1e;
+}
+
+.tab.active {
+  background: white;
+  border-radius: 10px;
+  font-weight: 600;
+}
+
+.view {
+  display: none;
+}
+
+.view.active {
+  display: block;
+}
